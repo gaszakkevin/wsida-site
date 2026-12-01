@@ -2,6 +2,33 @@
   "entries": [
     {
       "type": "short",
+      "title": "Goodnight Ember (Christmas Lofi) 🌙",
+      "url": "https://youtu.be/9C5WEVOiYwA",
+      "date": "2026-12-01",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
+      "type": "video",
+      "title": "Ember the Night-Light Dragon Lullaby (Fireside Lofi) | Bedtime Songs for Babies & Toddlers 🎄 45 Min",
+      "url": "https://youtu.be/eBYUSjZHCEo",
+      "date": "2026-11-30",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
+      "type": "short",
+      "title": "Sleep with Ember (Christmas Lofi) 💤",
+      "url": "https://youtu.be/P8brFkQrEwo",
+      "date": "2026-11-30",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
+      "type": "short",
       "title": "Goodnight Puff (Christmas Winter Lofi) 🌙",
       "url": "https://youtu.be/HNhm9GfBvRs",
       "date": "2026-11-30",
