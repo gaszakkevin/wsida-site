@@ -11,8 +11,26 @@
     },
     {
       "type": "video",
+      "title": "Willow's Goodnight Song | Willow the Star Whale 🌙 20 Min Soft Bedtime Lullaby for Babies & Toddlers",
+      "url": "https://youtu.be/oOf0Hn3wKo4",
+      "date": "2026-12-02",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
+      "type": "video",
       "title": "Mochi the Dumpling Cat Lullaby (Stable Lofi) | Bedtime Songs for Babies & Toddlers 🎄 45 Min",
       "url": "https://youtu.be/Plc6Rd_QjQo",
+      "date": "2026-12-02",
+      "note": "",
+      "source": "youtube-rss",
+      "live": false
+    },
+    {
+      "type": "short",
+      "title": "Goodnight Coral (Christmas Winter Lofi) 🌙",
+      "url": "https://youtu.be/yPFiSQCaRAc",
       "date": "2026-12-02",
       "note": "",
       "source": "youtube-rss",
@@ -20,8 +38,8 @@
     },
     {
       "type": "short",
-      "title": "Goodnight Coral (Christmas Winter Lofi) 🌙",
-      "url": "https://youtu.be/yPFiSQCaRAc",
+      "title": "Willow's Goodnight Song 💤",
+      "url": "https://youtu.be/8Nlk0Lm83cA",
       "date": "2026-12-02",
       "note": "",
       "source": "youtube-rss",
