@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "type": "short",
+      "title": "Goodnight Mochi (Christmas Lofi) 🌙",
+      "url": "https://youtu.be/vxrxvfrYWh0",
+      "date": "2026-12-03",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
+      "type": "short",
+      "title": "Sleep with Sol (Christmas Snowfall Lofi) 💤",
+      "url": "https://youtu.be/mBpnATfXr94",
+      "date": "2026-12-03",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
       "type": "video",
       "title": "Mochi the Dumpling Cat Lullaby (Christmas Stable Lofi) | Bedtime Songs for Babies & Toddlers 🎄 45 Mi",
       "url": "https://youtu.be/q7yFyH9tk4Y",
