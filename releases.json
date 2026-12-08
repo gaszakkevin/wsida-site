@@ -2,8 +2,35 @@
   "entries": [
     {
       "type": "short",
+      "title": "Sleeping Miso (Winter Garden Lofi) 💤",
+      "url": "https://youtu.be/35hkMlWrIas",
+      "date": "2026-12-08",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
+      "type": "video",
+      "title": "Miso the Mushroom Sprite | Cozy Winter Garden Lullaby ❄️ 45 Min Lofi Sleep Music for Kids",
+      "url": "https://youtu.be/nctxLim_nLc",
+      "date": "2026-12-07",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
+      "type": "short",
       "title": "Goodnight Sunny (Christmas Nap Lofi) 🌙",
       "url": "https://youtu.be/x60nalZyj_E",
+      "date": "2026-12-07",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
+      "type": "short",
+      "title": "Sleep with Miso (Winter Garden Lofi) 💤",
+      "url": "https://youtu.be/XFWiFZg3tIo",
       "date": "2026-12-07",
       "note": "",
       "source": "youtube-rss",
