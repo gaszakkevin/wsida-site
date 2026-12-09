@@ -1,9 +1,27 @@
 {
   "entries": [
     {
+      "type": "video",
+      "title": "Puff the Cloud Sheep | Christmas Lullaby for Babies 🎄 20 Min Baby Sleep Music",
+      "url": "https://youtu.be/SaGLEpsux-E",
+      "date": "2026-12-09",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
       "type": "short",
       "title": "Sleeping Daryl (Christmas Window Seat Lofi) 💤",
       "url": "https://youtu.be/9i5cep4nNSY",
+      "date": "2026-12-09",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
+      "type": "short",
+      "title": "Puff's Goodnight Song 💤 Christmas Lullaby for Babies",
+      "url": "https://youtu.be/-aoUaM7aycE",
       "date": "2026-12-09",
       "note": "",
       "source": "youtube-rss",
