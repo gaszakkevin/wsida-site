@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "type": "book",
+      "title": "Bramble and the Moonflower",
+      "url": "https://www.amazon.com/dp/B0HV2XNMG6",
+      "date": "2026-12-15",
+      "note": "",
+      "source": "owner-issue",
+      "live": true
+    },
+    {
+      "type": "coloring",
+      "title": "Bo's Bedtime Coloring Pack",
+      "url": "https://wsidadreams.gumroad.com/l/qghia",
+      "date": "2026-12-15",
+      "note": "",
+      "source": "gumroad",
+      "live": true
+    },
+    {
       "type": "video",
       "title": "Bo the Bundled Penguin Lullaby (Cozy Night Lofi) | Bedtime Songs for Babies & Toddlers 🎄 45 Min",
       "url": "https://youtu.be/xF0KNjb59CY",
