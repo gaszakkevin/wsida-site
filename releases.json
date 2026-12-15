@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "type": "video",
+      "title": "Sunny the Dream Pup Lullaby (Night Lofi) | Bedtime Songs for Babies & Toddlers 🎄 45 Min",
+      "url": "https://youtu.be/34O9nHlWeJ4",
+      "date": "2026-12-15",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
       "type": "book",
       "title": "Bramble and the Moonflower",
       "url": "https://www.amazon.com/dp/B0HV2XNMG6",
@@ -22,6 +31,15 @@
       "type": "short",
       "title": "Goodnight Bo (Christmas Winter Lofi) 🌙",
       "url": "https://youtu.be/m_tThVIf5GI",
+      "date": "2026-12-15",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
+      "type": "short",
+      "title": "Sleeping Sunny (Christmas Winter Lofi) 💤",
+      "url": "https://youtu.be/fRiR7vcvPRY",
       "date": "2026-12-15",
       "note": "",
       "source": "youtube-rss",
