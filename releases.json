@@ -1,9 +1,27 @@
 {
   "entries": [
     {
+      "type": "video",
+      "title": "Daryl the Dream Cat Lullaby (Snowy Night Lofi) | Bedtime Songs for Babies & Toddlers 🎄 45 Min",
+      "url": "https://youtu.be/HPqb4IaXUzk",
+      "date": "2026-12-17",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
       "type": "short",
       "title": "Goodnight Willow (Christmas Winter Lofi) 🌙",
       "url": "https://youtu.be/RexrShcACSc",
+      "date": "2026-12-17",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
+      "type": "short",
+      "title": "Sleep with Daryl (Christmas Winter Lofi) 💤",
+      "url": "https://youtu.be/2sLa0t9qWgI",
       "date": "2026-12-17",
       "note": "",
       "source": "youtube-rss",
