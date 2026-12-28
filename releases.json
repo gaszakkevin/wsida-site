@@ -1,9 +1,27 @@
 {
   "entries": [
     {
+      "type": "video",
+      "title": "A Soft Little Nuzzle, Then Back to Sleep | Mochi the Dumpling Cat Cozy Winter Cabin Lullaby (45 Min)",
+      "url": "https://youtu.be/oNoqCHjFnn0",
+      "date": "2026-12-28",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
       "type": "short",
       "title": "Goodnight Willow (Winter Sea Lofi) 🌙",
       "url": "https://youtu.be/_5vAKu-5A7o",
+      "date": "2026-12-28",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
+      "type": "short",
+      "title": "A Soft Little Nuzzle 💤 Mochi Winter Cabin",
+      "url": "https://youtu.be/DWKkih81XOI",
       "date": "2026-12-28",
       "note": "",
       "source": "youtube-rss",
