@@ -1,6 +1,15 @@
 {
   "entries": [
     {
+      "type": "book",
+      "title": "Tuck and the Slow Snowflake",
+      "url": "https://www.amazon.com/dp/B0HW8VS4SS",
+      "date": "2026-12-29",
+      "note": "",
+      "source": "owner-issue",
+      "live": true
+    },
+    {
       "type": "short",
       "title": "Goodnight Mochi by the Fire 🌙",
       "url": "https://youtu.be/gnuVGTqGeaQ",
