@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "type": "video",
+      "title": "Otto's Goodnight Song | Otto the Lantern Octopus 🌙 20 Min Soft Bedtime Lullaby for Babies & Toddlers",
+      "url": "https://youtu.be/AynPJkm453s",
+      "date": "2026-12-30",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
+      "type": "short",
+      "title": "Otto's Goodnight Song 💤",
+      "url": "https://youtu.be/nleeNaoxf3g",
+      "date": "2026-12-30",
+      "note": "",
+      "source": "youtube-rss",
+      "live": true
+    },
+    {
       "type": "book",
       "title": "Tuck and the Slow Snowflake",
       "url": "https://www.amazon.com/dp/B0HW8VS4SS",
